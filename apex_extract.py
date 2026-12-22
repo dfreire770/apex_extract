@@ -715,7 +715,6 @@ def extract(src_path: Path, out_dir: Path) -> None:
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python apex_extract.py <exported_app.sql> [output_dir]")
-        #C:\Users\DFreire\AppData\Local\Programs\Python\Python312\python.exe c:/Users/DFreire/Desktop/Projects/Apex/scripts/apex_extract.py f200.sql f200
         sys.exit(1)
 
     src  = Path(sys.argv[1])
